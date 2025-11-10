@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certificate Rank Sorter</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="hero">
+    <div class="overlay"></div>
+
+    <header>
+      <h1>🏆Certificate Rank Sorter</h1>
+      <p class="tagline">Sort student ranks beautifully using Merge Sort</p>
+    </header>
+
+    <main class="main-card">
+      <section class="input-section">
+        <textarea id="dataInput" placeholder="Enter data like:
+Gokul,89
+Anu,75
+Ravi,92
+Priya,85"></textarea>
+
+        <div class="button-group">
+          <button id="btnSample" class="btn-secondary">📋 Sample</button>
+          <label class="file-upload">
+            📁 Upload CSV
+            <input id="csvFile" type="file" accept=".csv">
+          </label>
+          <button id="btnSort" class="btn-primary glow">⚙️ Sort & Generate</button>
+        </div>
+      </section>
+
+      <section id="result" class="hidden">
+        <h2>🎯 Sorted Results</h2>
+        <table id="resultTable">
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Name</th>
+              <th>Marks</th>
+              <th>Certificate</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </main>
+
+   
+  </div>
+
+  <button id="btnDownload" class="floating-btn hidden">💾 Download CSV</button>
+  <script src="script.js"></script>
+</body>
+</html>
